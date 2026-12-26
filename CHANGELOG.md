@@ -1,5 +1,8 @@
 # Cambios
 
+## 0.3.0 — Prueba de 30 días
+- **La prueba pasa de 90 a 30 días por persona**, contados desde la primera vez que abres Convoy. Si la abriste hace 30 días o más, al actualizar verás la prueba como terminada. El precio no cambia: 10 USD, pago único.
+
 ## 0.2.1 — Prueba de 90 días por persona
 - **El periodo de prueba ahora dura 90 días por persona**, contados desde la primera vez que abres Convoy; ya no hay una fecha de fin para todos. Quienes usaban la 0.2.0 reciben 90 días completos desde el momento en que actualizan.
 - Los avisos muestran la fecha de fin calculada para ti: bienvenida («úsala gratis durante 90 días (hasta el …)»), línea permanente «Versión de prueba · quedan N días de 90 · Premium: 10 USD», recordatorios de los últimos 14 días y sección «Licencia» de Ajustes. Todo en español e inglés.

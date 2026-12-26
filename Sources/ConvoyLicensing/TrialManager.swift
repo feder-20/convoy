@@ -96,7 +96,7 @@ public final class TrialManager: @unchecked Sendable {
     private func stored(_ s: KeyValueStore) -> Date? { s.string(forKey: Key.firstLaunch).flatMap(Double.init).map { Date(timeIntervalSince1970: $0) } }
 
     /// Primer uso: se guarda en dos lugares independientes y se usa el más antiguo; si falta uno se recrea desde el otro.
-    /// Sin ninguno (instalación nueva o migración desde 0.2.0, de fecha fija) empieza ahora: 90 días completos.
+    /// Sin ninguno (instalación nueva o migración desde 0.2.0, de fecha fija) empieza ahora: 30 días completos.
     /// Un valor en el futuro (manipulado) se reemplaza por `effectiveNow`. Sin bloqueo: quien llama ya tiene el cerrojo.
     private func resolveFirstLaunch(effectiveNow: Date) -> Date {
         let found = [stored(store), stored(backup)].compactMap { $0 }

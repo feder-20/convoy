@@ -93,14 +93,14 @@
 "Premium activado · %@" = "Premium activated · %@";
 "Periodo de prueba terminado" = "Trial period ended";
 "Estás usando una versión de prueba (tester)" = "You are using a trial (tester) version";
-"Convoy está en periodo de prueba: úsala gratis durante 90 días (hasta el %@) y ayúdanos a mejorarla. Después, cada app costará 10 USD (pago único). Tus archivos nunca se tocan ni se pierden." = "Convoy is in a trial period: use it free for 90 days (until %@) and help us improve it. After that, each app will cost 10 USD (one-time payment). Your files are never touched or lost.";
+"Convoy está en periodo de prueba: úsala gratis durante 30 días (hasta el %@) y ayúdanos a mejorarla. Después, cada app costará 10 USD (pago único). Tus archivos nunca se tocan ni se pierden." = "Convoy is in a trial period: use it free for 30 days (until %@) and help us improve it. After that, each app will cost 10 USD (one-time payment). Your files are never touched or lost.";
 "Hoy es el último día del periodo de prueba de Convoy (hasta el %@). Después, la versión premium cuesta 10 USD (pago único). Tus archivos nunca se tocan ni se pierden." = "Today is the last day of the Convoy trial period (until %@). After that, the premium version costs 10 USD (one-time payment). Your files are never touched or lost.";
 "Quedan %d días del periodo de prueba de Convoy (hasta el %@). Después, la versión premium cuesta 10 USD (pago único). Tus archivos nunca se tocan ni se pierden." = "%d days are left in the Convoy trial period (until %@). After that, the premium version costs 10 USD (one-time payment). Your files are never touched or lost.";
 "La clave no es válida. Revisa que esté completa." = "The key is not valid. Check that it is complete.";
 "Esa clave es de otra app." = "That key is for another app.";
 "Esa clave ya está activada." = "That key is already activated.";
 "El periodo de prueba terminó. Activa Convoy premium para crear proyectos." = "The trial period has ended. Activate Convoy premium to create projects.";
-"La prueba de 90 días termina el %@" = "The 90-day trial ends on %@";
+"La prueba de 30 días termina el %@" = "The 30-day trial ends on %@";
 "Obtener premium" = "Get premium";
 "Obtener premium…" = "Get premium…";
 "Introducir clave…" = "Enter key…";

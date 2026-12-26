@@ -6,8 +6,8 @@ public enum LicenseConstants {
     public static let priceText = "10 USD"
     /// Única constante de la página de compra: es lo único que la app abre en el navegador.
     public static let purchaseURL = URL(string: "https://chocolitossoft.com/premium")!
-    /// La prueba dura 90 días por persona, contados desde la primera vez que abre la app.
-    public static let trialDays = 90
+    /// La prueba dura 30 días por persona, contados desde la primera vez que abre la app.
+    public static let trialDays = 30
     /// Clave pública ECDSA P-256 (SPKI DER en base64).
     public static let publicKeyDER = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAErtZHvwOjaMNN6Wv5ts90ulpylP9W1Y9Q7ChUIEvUlSZs7Tjvf+ZvGKoVDkE6Xl/LRx5k67YzxqilIIAE/c2GXQ=="
 }
@@ -24,17 +24,17 @@ public enum TrialState: Equatable, Sendable {
 public enum TrialPolicy {
     public static let lastDaysThreshold = 14
 
-    /// Primer día ya vencido (00:00 local): D0 + 90 días de calendario, con D0 = día local de `firstLaunch`.
+    /// Primer día ya vencido (00:00 local): D0 + 30 días de calendario, con D0 = día local de `firstLaunch`.
     public static func expiryDay(firstLaunch: Date, calendar: Calendar = .current) -> Date {
         calendar.date(byAdding: .day, value: LicenseConstants.trialDays, to: calendar.startOfDay(for: firstLaunch))!
     }
 
-    /// Último día de la prueba (D0 + 89, 00:00 local): el que se muestra como «hasta el <fecha>».
+    /// Último día de la prueba (D0+29, 00:00 local): el que se muestra como «hasta el <fecha>».
     public static func endDate(firstLaunch: Date, calendar: Calendar = .current) -> Date {
         calendar.date(byAdding: .day, value: -1, to: expiryDay(firstLaunch: firstLaunch, calendar: calendar))!
     }
 
-    /// Días de calendario hasta `expiryDay`: el día D0 devuelve 90; D0+89, 1 («último día»); D0+90 en adelante, 0 o menos.
+    /// Días de calendario hasta `expiryDay`: el día D0 devuelve 30; D0+29, 1 («último día»); D0+30 en adelante, 0 o menos.
     public static func daysLeft(now: Date, firstLaunch: Date, calendar: Calendar = .current) -> Int {
         let today = calendar.startOfDay(for: now)
         return calendar.dateComponents([.day], from: today, to: expiryDay(firstLaunch: firstLaunch, calendar: calendar)).day ?? 0

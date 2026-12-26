@@ -227,7 +227,7 @@ final class ModelTests: XCTestCase {
     }
 
     func testExpiredTrialBlocksCreationWithoutTouchingDiskAndNotifies() async throws {
-        let m = makeModel(trial: makeTrial(now: Self.date(2027, 3, 1)))
+        let m = makeModel(trial: makeTrial(now: Self.date(2026, 12, 31)))
         var notified = false
         m.onTrialExpired = { notified = true }
         m.projectName = "No debe crearse"
@@ -235,7 +235,7 @@ final class ModelTests: XCTestCase {
         XCTAssertTrue(notified)
         XCTAssertEqual(try fm.contentsOfDirectory(atPath: dest.path), [])
         XCTAssertEqual(m.message, ConvoyError.trialExpired.localizedDescription)
-        let t = makeTrial(now: Self.date(2027, 2, 28))
+        let t = makeTrial(now: Self.date(2026, 12, 30))
         let ok = makeModel(trial: t); ok.projectName = "Sí se crea"
         await ok.create()
         XCTAssertTrue(fm.fileExists(atPath: dest.appendingPathComponent("Sí se crea").path))

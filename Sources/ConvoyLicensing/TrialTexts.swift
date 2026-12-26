@@ -35,13 +35,13 @@ public enum TrialTexts {
     }
 
     public static func welcomeBody(endDate: String) -> String {
-        tr("Convoy está en periodo de prueba: úsala gratis durante 90 días (hasta el %@) y ayúdanos a mejorarla. Después, cada app costará 10 USD (pago único). Tus archivos nunca se tocan ni se pierden.", endDate)
+        tr("Convoy está en periodo de prueba: úsala gratis durante 30 días (hasta el %@) y ayúdanos a mejorarla. Después, cada app costará 10 USD (pago único). Tus archivos nunca se tocan ni se pierden.", endDate)
     }
     public static func reminderBody(daysLeft: Int, endDate: String) -> String {
         daysLeft == 1 ? tr("Hoy es el último día del periodo de prueba de Convoy (hasta el %@). Después, la versión premium cuesta 10 USD (pago único). Tus archivos nunca se tocan ni se pierden.", endDate)
                       : tr("Quedan %d días del periodo de prueba de Convoy (hasta el %@). Después, la versión premium cuesta 10 USD (pago único). Tus archivos nunca se tocan ni se pierden.", daysLeft, endDate)
     }
-    public static func endLine(endDate: String) -> String { tr("La prueba de 90 días termina el %@", endDate) }
+    public static func endLine(endDate: String) -> String { tr("La prueba de 30 días termina el %@", endDate) }
 
     public static func message(for error: LicenseError) -> String {
         switch error {
